@@ -1,6 +1,6 @@
 # SWARNAVO SEN · MATCHDAY / BUILD XI
 
-<p align="center"><img src="assets/matchday-header.svg" width="100%" alt="Animated floodlit football stadium, tactical routes, rolling football and dimensional Swarnavo Sen title" /></p>
+<p align="center"><img src="assets/matchday-header.svg?v=fd72129" width="100%" alt="Animated floodlit football stadium, tactical routes, rolling football and dimensional Swarnavo Sen title" /></p>
 
 <p align="center"><b>COMPUTER SCIENCE STUDENT · FOOTBALL FAN · BUILDER</b><br />I love the beautiful game and building useful things with code.<br />Right now: <b>MEDISYNC</b> · Python · DSA · OpenCV</p>
 
