@@ -1,6 +1,6 @@
 # SWARNAVO SEN · MATCHDAY / BUILD XI
 
-<p align="center"><img src="assets/profile-matchday-loop.gif?v=neon-title-loop" width="100%" alt="Looping football stadium banner with Swarnavo Sen in neon and synchronized letter-by-letter taglines" /></p>
+<p align="center"><img src="assets/profile-matchday-loop.gif?v=optimized-loop-v2" width="100%" alt="Looping football stadium banner with Swarnavo Sen in neon and synchronized letter-by-letter taglines" /></p>
 
 <p align="center"><b>COMPUTER SCIENCE STUDENT · FOOTBALL FAN · BUILDER</b><br />I love the beautiful game and building useful things with code.<br />Right now: <b>MEDISYNC</b> · Python · DSA · OpenCV</p>
 
