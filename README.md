@@ -12,8 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://swarnavosen10-byte.github.io/PORTFOLIO-WEBSITE/"><img src="https://img.shields.io/badge/ENTER_THE_INTERACTIVE_PORTFOLIO-3D_PROJECTS_%C2%B7_HOVER_%C2%B7_EXPLORE-1b4d31?style=for-the-badge&logo=three.js&logoColor=white" alt="Open Swarnavo's interactive 3D portfolio" /></a><br />
-  <sub>Explore the live portfolio for interactive project visuals and 3D models.</sub>
+  <a href="https://swarnavosen10-byte.github.io/MATCHDAY-BUILD-XI/"><img src="https://img.shields.io/badge/OPEN_MATCHDAY-INTERACTIVE_3D_FOOTBALL_PITCH-14532d?style=for-the-badge&logo=three.js&logoColor=white" alt="Open the interactive 3D Matchday project pitch" /></a>
+  <a href="https://swarnavosen10-byte.github.io/PORTFOLIO-WEBSITE/"><img src="https://img.shields.io/badge/OPEN_MY_PORTFOLIO-PERSONAL_3D_WEBSITE-7c2d12?style=for-the-badge&logo=three.js&logoColor=white" alt="Open Swarnavo's separate personal portfolio website" /></a><br />
+  <sub>Two different experiences: scout projects on the interactive football pitch, or visit my personal 3D portfolio website.</sub>
 </p>
 
 ---
@@ -58,7 +59,7 @@ In progress: doctor and patient management, appointments, medical records, and m
 
 ## 04 · INTERACTIVE PROJECT PITCH
 
-The standalone preview uses Three.js to turn all seven projects into animated player characters on a 3D pitch. [Open the Three.js portfolio diorama ↗](https://swarnavosen10-byte.github.io/PORTFOLIO-WEBSITE/)
+[Open the interactive Matchday 3D pitch ↗](https://swarnavosen10-byte.github.io/MATCHDAY-BUILD-XI/) to orbit the field, hover or click the project players, and scout each build. My separate [personal 3D portfolio website ↗](https://swarnavosen10-byte.github.io/PORTFOLIO-WEBSITE/) remains its own experience. GitHub README pages cannot run Three.js/WebGL, so the live pitch is hosted separately.
 
 ## 05 · THE KIT
 
@@ -95,6 +96,7 @@ CURRENT   MEDISYNC · Python · DSA · OpenCV
 <p align="center"><img src="assets/trophy-room.svg" width="100%" alt="Custom local trophy room artwork" /></p>
 
 <p align="center"><b>FULL TIME FOOTBALL FAN · FULL TIME LEARNER · ALWAYS BUILDING</b><br />Thanks for visiting. See you at the next match. ⚽</p>
+
 
 
 
