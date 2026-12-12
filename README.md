@@ -11,6 +11,11 @@
 <a href="mailto:swarnavosen10@gmail.com"><img src="assets/social-email.png" width="22%" alt="Email Swarnavo" /></a>
 </p>
 
+<p align="center">
+  <a href="https://swarnavosen10-byte.github.io/PORTFOLIO-WEBSITE/"><img src="https://img.shields.io/badge/ENTER_THE_INTERACTIVE_PORTFOLIO-3D_PROJECTS_%C2%B7_HOVER_%C2%B7_EXPLORE-1b4d31?style=for-the-badge&logo=three.js&logoColor=white" alt="Open Swarnavo's interactive 3D portfolio" /></a><br />
+  <sub>Explore the live portfolio for interactive project visuals and 3D models.</sub>
+</p>
+
 ---
 
 ## 01 · THE PLAYER
